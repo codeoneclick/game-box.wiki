@@ -1,1 +1,1 @@
-Welcome to the game-box wiki!
+Welcome to the "Hyper Drift: Night Racing" game page!
