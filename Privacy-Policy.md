@@ -5,7 +5,6 @@
   <meta http-equiv="Content-Style-Type" content="text/css">
 </head>
 <body>
-<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; line-height: 22.0px; font: 18.0px Times; color: #000000; -webkit-text-stroke: #000000"><span class="s1"><b>Privacy Policy</b></span></h2>
 <p class="p2"><span class="s1">"Hyper Drift: Night Race" app as a Freemium app. This SERVICE is provided by at no cost and is intended for use as is.<span class="Apple-converted-space"> </span></span></p>
 <p class="p2"><span class="s1">This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.<span class="Apple-converted-space"> </span></span></p>
 <p class="p2"><span class="s1">If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.<span class="Apple-converted-space"> </span></span></p>
